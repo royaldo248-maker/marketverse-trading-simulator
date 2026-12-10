@@ -1,0 +1,12 @@
+{
+  "background_color": "#000000",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "MarketVerse Trading Simulator",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Market verse",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "description": "Simulator trading saham, kripto, forex, XAUUSD, dan obligasi."
+}
